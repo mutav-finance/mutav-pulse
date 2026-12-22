@@ -4,7 +4,11 @@
   "private": true,
   "overrides": {
     "axios": "^1.21.1",
-    "protobufjs": "^7.6.6"
+    "jayson": "^5.1.0",
+    "protobufjs": "^7.6.6",
+    "semver": "^7.8.6",
+    "toml": "^5.0.1",
+    "zod": "^4.6.7"
   },
   "scripts": {
     "dev": "next dev",
@@ -16,7 +20,7 @@
     "e2e": "playwright test"
   },
   "dependencies": {
-    "@creit.tech/stellar-wallets-kit": "^2.3.0",
+    "@creit.tech/stellar-wallets-kit": "^2.8.0",
     "@fontsource-variable/inter": "^5.2.8",
     "@fontsource-variable/jetbrains-mono": "^5.2.8",
     "@xyflow/react": "^12.11.1",
@@ -40,12 +44,12 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@vitest/ui": "^4.1.9",
+    "@vitest/ui": "^4.1.12",
     "eslint": "^9",
     "eslint-config-next": "16.5.2",
     "tailwindcss": "^4",
     "typescript": "^5",
-    "vitest": "^4.1.9"
+    "vitest": "^4.1.12"
   },
   "ignoreScripts": [
     "sharp",
