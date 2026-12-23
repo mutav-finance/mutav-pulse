@@ -41,7 +41,7 @@ Tests run under `e.mock_all_auths_allowing_non_root_auth()`.
 
 ## Audit status
 
-**Not audited.** mutav-pulse is a hackathon proof-of-concept (Stellar Pulso) and a throwaway prototype. It is **not** the production `mutav-stellar` `Fund` contract — that is a separately audited surface (NearX) and shares no code or deployment with this testbed. Nothing here should be treated as production-ready or mainnet-bound.
+**Not audited.** mutav-pulse is a hackathon proof-of-concept (Stellar Pulso) and a throwaway prototype. It is **not** the production `mutav-stellar` `Fund` contract — that is a separate, also unaudited surface and shares no code or deployment with this testbed. Nothing here should be treated as production-ready or mainnet-bound.
 
 Hardening that remains before any mainnet consideration:
 

@@ -52,4 +52,4 @@ This complements the [security model](./security-model.md) (the authority rules 
 ## Out of scope / hardening before mainnet
 
 - **DeFindex slippage floor** — a conservative 0.5% default (`max_slippage_bps`), not yet characterized against a real DeFindex vault. Tune via `set_max_slippage_bps` before mainnet.
-- **No external audit** — this is a hackathon proof of concept; it is not the audited production `mutav-stellar` Fund.
+- **No external audit** — this is a hackathon proof of concept; it is not the `mutav-stellar` Fund, which is also unaudited.

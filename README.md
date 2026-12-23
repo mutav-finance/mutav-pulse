@@ -114,7 +114,7 @@ The MUSD vault settles in the cUSD SAC `CAWAVKYQ5AFSM3PVEZ4COPMBCOQDRCNB4LVGDOZ6
 | **`cover_exit`** | **property-recovery payout — 1,000 cBRL → landlord** | [`18cfe2d0`](https://stellar.expert/explorer/testnet/tx/18cfe2d01e79c7c9d093b54a295b7aced74a0e5048c5b6c146e6a8cd1a152d11) |
 | **`cover_default`** | **rent-arrears payout — 2,000 cBRL → landlord** | [`5aa4b5bc`](https://stellar.expert/explorer/testnet/tx/5aa4b5bc0f8f01d93ca89adeefd2dce3dc1ba02386847d2db50867d49dbb80ce) |
 
-**2. The yield integration (DeFindex)** — the MUSD reserve routes idle capital through our audited `adapter-defindex` into a **real [DeFindex](https://www.defindex.io/) vault** (created via DeFindex's testnet factory over our cUSD) and back:
+**2. The yield integration (DeFindex)** — the MUSD reserve routes idle capital through our unaudited `adapter-defindex` into a **real [DeFindex](https://www.defindex.io/) vault** (created via DeFindex's testnet factory over our cUSD) and back:
 
 | Operation | What it proves | Transaction |
 |---|---|---|
@@ -202,4 +202,4 @@ The strategy allocator is a trait, so new yield venues plug in without touching 
 
 ---
 
-*Mutav Pulse is a hackathon proof of concept of MUTAV's decentralized guarantee system, on Stellar testnet — not coupled to mutav's audited production `mutav-stellar` Fund. Built to demonstrate the integration and the trust-minimized guarantee model.*
+*Mutav Pulse is a hackathon proof of concept of MUTAV's decentralized guarantee system, on Stellar testnet — not coupled to mutav's separate, also unaudited `mutav-stellar` Fund. Built to demonstrate the integration and the trust-minimized guarantee model.*
