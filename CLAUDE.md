@@ -3,7 +3,7 @@
 Stellar Pulso hackathon testbed for the **MUTAV** reserve/fund (rental-guarantee
 infrastructure). A solvency-gated tokenized reserve vault with premium-gated coverage,
 a diversified yield allocator, and a frontend. Org: `mutav-finance`. Throwaway prototype
-(not coupled to the audited `mutav-stellar` Fund).
+(not coupled to the `mutav-stellar` Fund; neither is audited).
 
 ## Contracts (Soroban, Rust — `contracts/`)
 

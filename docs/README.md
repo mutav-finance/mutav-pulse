@@ -2,7 +2,7 @@
 
 Protocol documentation for **mutav-pulse** — a solvency-gated tokenized reserve vault on Stellar/Soroban that backs Brazilian rental *fianças*, pays out tenant defaults, and earns DeFi yield on idle capital.
 
-> Hackathon proof of concept on Stellar testnet. Not the audited production `mutav-stellar` Fund. Written for developers and technical reviewers.
+> Hackathon proof of concept on Stellar testnet. Not the `mutav-stellar` Fund, which is also unaudited. Written for developers and technical reviewers.
 
 New here? Start with the [Overview](./overview.md), then the [Quickstart](./guides/quickstart.md).
 

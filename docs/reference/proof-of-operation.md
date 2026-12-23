@@ -3,7 +3,7 @@
 > Every transaction below is real and on-chain — the integration is **load-bearing, not a slide**.
 > Two things are proven live: **(1)** the rental-guarantee protocol itself — underwrite a *fiança*,
 > collect the premium, and pay out both coverage legs to a real landlord — and **(2)** the yield
-> integration — the reserve's idle capital flowing through our audited `adapter-defindex` into a
+> integration — the reserve's idle capital flowing through our unaudited `adapter-defindex` into a
 > real [DeFindex](https://www.defindex.io/) vault and back.
 
 Network: **testnet** (`Test SDF Network ; September 2015`) · Explorer: `https://stellar.expert/explorer/testnet`
@@ -67,7 +67,7 @@ is load-bearing and exercised live below.
 | # | Operation | What it proves | Tx |
 |---|---|---|---|
 | 1 | `create_defindex_vault` | DeFindex factory creates our cUSD vault | [`66d249ad`](https://stellar.expert/explorer/testnet/tx/66d249add8f18158b499473befc4d2cfe5daef269bceeedc9a6c12cd2de2fb81) |
-| 2 | adapter `deploy` | our audited adapter deployed | [`973bf5d1`](https://stellar.expert/explorer/testnet/tx/973bf5d16e083f2fed45092d8bb7114b6e92d9367883ee7269d8ff630164c0e0) |
+| 2 | adapter `deploy` | our adapter deployed | [`973bf5d1`](https://stellar.expert/explorer/testnet/tx/973bf5d16e083f2fed45092d8bb7114b6e92d9367883ee7269d8ff630164c0e0) |
 | 3 | `set_vault` | adapter → DeFindex vault | [`a4c82fdf`](https://stellar.expert/explorer/testnet/tx/a4c82fdfcbc5af2aef9e67212952846a9422cf3993677cd904f01e3525e7795a) |
 | 4 | `set_controller` | adapter authorizes only the MUSD vault | [`8b22dd11`](https://stellar.expert/explorer/testnet/tx/8b22dd11dbfba71be08ec84a604898a07297a54f2ab82cfa6c89cec2c6f8e240) |
 | 5 | `remove_strategy` (mock) | unwire the mock (auto-divests) | [`7daadbe7`](https://stellar.expert/explorer/testnet/tx/7daadbe746311a729b47ccb2e1f02e1060638f56156e2544ddd72e41666cec40) |

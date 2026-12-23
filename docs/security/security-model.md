@@ -49,4 +49,4 @@ Every deployed contract (`vault` / `policy` / `registry` / `adapter-defindex`) h
 
 ## What this is not
 
-mutav-pulse is a hackathon **proof of concept** on testnet — **not audited**, and **not** the production `mutav-stellar` Fund (which is separately audited). See [testing & audits](./testing-and-audits.md) for coverage and the hardening that remains before any mainnet path, and the [threat model](./threat-model.md) for the attack-surface analysis.
+mutav-pulse is a hackathon **proof of concept** on testnet — **not audited**, and **not** the production `mutav-stellar` Fund (which is also unaudited). See [testing & audits](./testing-and-audits.md) for coverage and the hardening that remains before any mainnet path, and the [threat model](./threat-model.md) for the attack-surface analysis.
